@@ -2,11 +2,11 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;  
 
-public class Main {
+public class Main { //class utama untuk menjalankan program
     public static void main(String[] args) {
-        List<Anggota> daftarAnggota = new ArrayList<>();
+        List<Anggota> daftarAnggota = new ArrayList<>();//agregasi, class main memiliki daftar anggota, class anggota tidak memiliki daftar anggota
         //DATA MAHASISWA (4digit terakhir)
-        daftarAnggota.add(new Anggota("Reynata Mahessa", 0703, "Mahasiswa"));
+        daftarAnggota.add(new Anggota("Reynata Mahessa", 0703, "Mahasiswa")); //
         daftarAnggota.add(new Anggota("John Doe", 1234, "Mahasiswa"));
         daftarAnggota.add(new Anggota("Jane Smith", 5678, "Mahasiswa"));
         daftarAnggota.add(new Anggota("Alice Johnson", 9012, "Mahasiswa"));

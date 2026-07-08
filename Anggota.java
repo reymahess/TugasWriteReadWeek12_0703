@@ -1,7 +1,7 @@
 public class Anggota {
-     String nama;
-    private int id;
-    private String jenis; //pakai 2 tipe data untuk 3 variabel
+    private String nama; //encapsulation
+    private int id; // encapsulation
+    private String jenis; //pakai 2 tipe data untuk 3 variabel, encapsulation
 
     public Anggota(String nama, int id, String jenis) { //constructor
         this.nama = nama;
